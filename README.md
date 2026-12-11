@@ -3,7 +3,7 @@
 Computer Systems Engineering student at **TecNM – Instituto Tecnológico de Tijuana** (Baja California, MX).
 I build full-stack and data tools for health-tech, IoT and everyday operations, and AI-assisted developer tooling — from Flutter/FastAPI apps to offline-first PWAs, telemetry pipelines and Claude Code plugins.
 
-📫 [LinkedIn](https://www.linkedin.com/in/yael-kristoph-triana-s%C3%A1nchez-60366a2b8/) · yael.trianasanchez@gmail.com · 📄 [CV](<!-- TODO: CV link -->)
+📫 [LinkedIn](https://www.linkedin.com/in/yael-kristoph-triana-s%C3%A1nchez-60366a2b8/) · yael.trianasanchez@gmail.com · 📄 [CV](<Yael_Triana_CV.pdf>)
 
 ---
 
